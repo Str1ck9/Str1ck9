@@ -38,7 +38,7 @@ I keep hospital desktops running by day (Citrix, IGEL, a lot of PowerShell) and 
 
 - **Field journal:** [strickstuff.com](https://www.strickstuff.com/): systems notes, projects and the occasional off-road trip, logged since 2006
 - **Tandem:** [strickstuff.com/tandem-vm](https://www.strickstuff.com/tandem-vm/): downloads and screenshots
-- **LinkedIn:** [James Strickland](https://www.linkedin.com/in/james-strickland-391434352/)
+- **LinkedIn:** [James Strickland](https://www.linkedin.com/in/james-strickland-8181a246/)
 - **Email:** [info@strickstuff.com](mailto:info@strickstuff.com)
 
 <sub>Graphics drawn in VectorCraft from the strickstuff.com field-journal palette. They switch with your GitHub light or dark theme.</sub>
